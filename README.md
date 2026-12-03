@@ -16,7 +16,7 @@ Watch MathSnap AI in action:
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Handwritten Equation Recognition:** Capture or select an image containing a handwritten mathematical expression.
 - **AI-Powered Recognition:** Uses the pretrained Mini-CoMER model to recognize mathematical expressions.
